@@ -1,0 +1,11 @@
+{
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQ20wSDNhUXNtdDZMS3g4WlZDU3F1cW5iNGxKM0VKcXV6cWlsRHFyR2NWQVBhZlR5aU5jcmtXSGtGVHIramNvWm5PMVpNQXZBY0hQa1RBSDkrZTFTeUhRY0tOK1RqRVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg2NTg1CWZpbGU6TmV3IFZpc2lvbiBBdXRvIFBsYW5fMi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wCk1DQVpseUtNSlZJNWhiNjNabmxSNnJpMFk3a0JocFVsS2NreFh1MzVocEZTYmduK0dNek1DZ0VDamJCVlUwOVBsenkxUG8yZHdrdDdHNEF1Ukk3UkN3PT0K",
+                                             "url":  "https://github.com/ahmobileubl-sys/new-vision-auto-plan-updates/releases/download/v2.0.0/New.Vision.Auto.Plan_2.0.0_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-25T08:17:02Z",
+    "version":  "2.0.0",
+    "notes":  "Initial release of New Vision Auto Plan v2.0.0 with auto-updater and Supervisor PIN."
+}
